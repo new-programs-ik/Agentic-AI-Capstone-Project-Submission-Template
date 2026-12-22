@@ -1,0 +1,32 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*service-account*.json
+credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# Local data, models and databases
+data/*.db
+data/*.sqlite
+data/vector_store/
+data/audio/
+models/
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

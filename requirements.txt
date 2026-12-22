@@ -1,0 +1,23 @@
+# List every dependency with a minimum version, e.g. langgraph>=0.2.0
+# Generate from your working environment with: pip freeze > requirements.txt
+# then remove packages you don't actually use.
+
+python-dotenv>=1.0.0
+pytest>=8.0.0
+
+# --- Agent framework (pick yours) ---
+# langgraph>=
+# langchain>=
+# langchain-openai>=
+
+# --- LLM / embeddings ---
+# openai>=
+# sentence-transformers>=
+
+# --- Vector DB / database ---
+# faiss-cpu>=
+# sqlalchemy>=
+
+# --- UI ---
+# streamlit>=
+# gradio>=
