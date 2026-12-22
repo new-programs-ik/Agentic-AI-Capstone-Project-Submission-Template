@@ -82,6 +82,7 @@ The program also asks for a short demo video (5–10 minutes for most projects; 
 ## Final Check Before You Submit
 
 - [ ] All 5 deliverables are ticked above.
-- [ ] Template guidance comments (`<!-- ... -->`) and unused placeholders are removed.
-- [ ] `HOW_TO_USE_THIS_TEMPLATE.md` is deleted.
+- [ ] `README_TEMPLATE.md` has replaced `README.md` (`mv README_TEMPLATE.md README.md`).
+- [ ] All `[placeholders]` are filled in and the template's guidance comments are removed.
+- [ ] The `docs/examples/` folder is deleted.
 - [ ] Submitted before the cohort deadline or within the 14-day grace period.

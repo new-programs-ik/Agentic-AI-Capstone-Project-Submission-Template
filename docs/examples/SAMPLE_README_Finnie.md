@@ -6,13 +6,13 @@
 
 > A multi-agent tutor that helps first-time investors understand financial concepts, analyse their portfolio and plan savings goals, without giving financial advice.
 
-| | |
+| Item | Details |
 |---|---|
 | **Capstone project** | Project 1 – Finnie: AI Finance Assistant |
 | **Learner** | Jane Doe · Cohort 7 |
 | **Live application** | https://huggingface.co/spaces/janedoe/finnie *(example)* |
 | **Demo video** | https://youtu.be/example *(example)* |
-| **Architecture docs** | [docs/ARCHITECTURE.md](../ARCHITECTURE.md) |
+| **Architecture docs** | `docs/ARCHITECTURE.md` |
 
 ---
 
@@ -60,7 +60,7 @@ flowchart LR
     QA & PA & MA & GP & NS & TX --> UI
 ```
 
-Full details: [docs/ARCHITECTURE.md](../ARCHITECTURE.md)
+Full details: `docs/ARCHITECTURE.md`
 
 ---
 
@@ -135,14 +135,17 @@ pytest tests/ -v
 
 **Concept question (Finance Q&A agent)**
 > **User:** What's the difference between an ETF and a mutual fund?
+>
 > **Finnie:** Explains trading, fees and minimums in plain language, cites 2 KB articles and adds the education disclaimer.
 
 **Portfolio (Portfolio Analysis agent)**
 > **User:** *uploads sample_portfolio.csv*
+>
 > **Finnie:** Shows the allocation chart, flags that 62% is in one sector and explains what diversification means.
 
 **Edge case: API limit reached**
 > **User:** What's AAPL trading at?
+>
 > **Finnie:** Returns the cached quote with its timestamp and notes that live data refreshes later.
 
 ---
@@ -152,7 +155,7 @@ pytest tests/ -v
 - **Live URL:** https://huggingface.co/spaces/janedoe/finnie *(example)*
 - **Platform:** Hugging Face Spaces (Streamlit SDK)
 - **How to access:** Open the link; no login needed. Sample portfolios are in the Portfolio tab.
-- **Steps:** see [docs/DEPLOYMENT.md](../DEPLOYMENT.md)
+- **Steps:** see `docs/DEPLOYMENT.md`
 
 ---
 

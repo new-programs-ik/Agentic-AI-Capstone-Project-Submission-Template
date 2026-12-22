@@ -10,7 +10,7 @@
 
 ## Our Deployment
 
-| | |
+| Item | Details |
 |---|---|
 | **Live URL** | [https://your-deployed-app-url] |
 | **Platform** | [e.g., Hugging Face Spaces] |
