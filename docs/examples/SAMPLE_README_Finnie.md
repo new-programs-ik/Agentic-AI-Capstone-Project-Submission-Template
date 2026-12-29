@@ -8,6 +8,7 @@
 
 | Item | Details |
 |---|---|
+| **Program** | Pro-Code |
 | **Capstone project** | Project 1 – Finnie: AI Finance Assistant |
 | **Learner** | Jane Doe · Cohort 7 |
 | **Live application** | https://huggingface.co/spaces/janedoe/finnie *(example)* |

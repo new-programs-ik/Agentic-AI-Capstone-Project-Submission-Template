@@ -1,8 +1,10 @@
-# Agentic AI Capstone: Project Submission Template
+# Agentic AI Capstone: Pro-Code Submission Template
 
 **Applied Agentic AI · Arizona State University (ASU) × Thunderbird School of Global Management**
 
-This repository is the starting point for your capstone submission. It gives your project the structure evaluators expect and covers all **5 required deliverables**. Fill it in with your own project, then submit your repository link.
+This repository is the starting point for your capstone submission in the **Pro-Code program**. It gives your project the structure evaluators expect and covers all **5 required deliverables**. Fill it in with your own project, then submit your repository link.
+
+> In the **No-Code** or **Low-Code** program? Use the [No-Code & Low-Code submission template](https://github.com/new-programs-ik/agentic-ai-capstone-submission-template-low-code-no-code) instead.
 
 ---
 

@@ -1,6 +1,7 @@
 # Capstone Submission Checklist
 
 **Applied Agentic AI · Arizona State University (ASU) × Thunderbird School of Global Management**
+**Pro-Code program**
 
 Your capstone is complete only when **all 5 deliverables** below are in place. Tick every box before you submit.
 

@@ -1,6 +1,7 @@
 <!--
   CAPSTONE README TEMPLATE (Deliverable 03)
   Applied Agentic AI, ASU x Thunderbird School of Global Management
+  Pro-Code program
 
   How to use this file:
   1. Replace README.md with this file:  mv README_TEMPLATE.md README.md
@@ -18,6 +19,7 @@
 
 | Item | Details |
 |---|---|
+| **Program** | Pro-Code |
 | **Capstone project** | [e.g., Project 1 – Finnie: AI Finance Assistant / Own project] |
 | **Learner** | [Your full name] · [Cohort] |
 | **Live application** | [https://your-deployed-app-url] |
