@@ -28,7 +28,7 @@ This repository is the starting point for your capstone submission in the **Pro-
 
 ## Getting Started
 
-1. **Create your repository.** Click **Use this template → Create a new repository** at the top of this page. Alternatively, download the code as a ZIP and push it to a new repository of your own.
+1. **Create your repository.** On this page, click **Code → Download ZIP** and unzip it. Create a new repository in your own GitHub account, then add the unzipped files to it.
 2. **Add your code.** Move your project code into `src/`. Rename or add folders to match your project. If your problem statement prescribes a structure (Projects 3, 4 and 6 do), follow that instead.
 3. **Write your README.** Replace this file with the template, then fill in every `[placeholder]`:
    ```bash
