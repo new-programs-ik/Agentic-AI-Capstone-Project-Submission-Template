@@ -1,4 +1,4 @@
-# Agentic AI Capstone: Pro-Code Submission Template
+# Agentic AI: Pro-Code Capstone Project Submission Template
 
 **Applied Agentic AI · Arizona State University (ASU) × Thunderbird School of Global Management**
 
